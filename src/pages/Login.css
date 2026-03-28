@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* FULL SPLIT */
+.login-wrapper {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT (WHITE) */
+.login-left {
+  width: 50%;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px;
+}
+
+/* TITLE */
+.title {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+/* LOGIN TEXT */
+.login-left h2 {
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+.login-left input {
+  width: 70%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  background: transparent;
+}
+
+.login-left input:focus {
+  outline: none;
+  border-bottom: 1px solid black;
+}
+
+/* BUTTON */
+.login-left button {
+  width: 70%;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.login-left button:hover {
+  background: #333;
+}
+
+/* RIGHT (BLACK) */
+.login-right {
+  width: 50%;
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* BRAND TEXT */
+.branding {
+  text-align: center;
+}
+
+.branding h1 {
+  font-size: 36px;
+  letter-spacing: 3px;
+}
+
+.branding p {
+  margin-top: 10px;
+  color: #aaa;
+}
